@@ -216,24 +216,143 @@
     <!-- _pages/publications.md -->
 <div class="publications">
 
-<h2 class="bibliography">2025</h2>
-<ol class="bibliography">
-<li>
+<h2 class="bibliography">2026</h2>
+<ol class="bibliography"><li>
+
 <div class="row">
   
-    <div class="col col-sm-2 abbr">
-          <abbr class="badge rounded w-100">KBS</abbr>
-        
+    <div class="col-12 col-sm-2 publication-meta">
       
-
-
+        <div class="publication-labels">
+          
+            
+            <span class="publication-label publication-venue">ACM MM</span>
+          
+          
+        </div>
+      
 
       
     </div>
   
 
   <!-- Entry bib key -->
-  <div id="ZHANG2025114554" class="col-sm-8">
+  <div id="10.1145/3767308.3835243" class="col publication-entry">
+    <!-- Title -->
+    <div class="title">Hybrid-Domain Posterior Sampling for Inverse Problems via Latent Flow Matching</div>
+    <!-- Author -->
+    <div class="author">
+      
+
+      
+      <em>Hongjie
+            Wu<sup>*</sup></em>, Yiping
+            Xie<sup>*</sup>, and <a href="https://scholar.google.com/citations?user=0TCaWKwAAAAJ" rel="external nofollow noopener" target="_blank">Jiancheng
+              Lv</a>
+      
+    </div>
+
+    <!-- Journal/Book title and date -->
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+
+    <div class="periodical">
+      <em>In Proceedings of the 34th ACM International Conference on Multimedia</em> , Rio de Janeiro, Brazil,  2026
+    </div>
+    <div class="periodical">
+      
+    </div>
+
+    
+    
+
+    <!-- Links/Buttons -->
+    <div class="links">
+      
+
+      
+        <a href="https://doi.org/10.1145/3767308.3835243" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Paper</a>
+      
+
+      
+        <button type="button" class="btn btn-sm z-depth-0" data-publication-toggle="" aria-expanded="false" aria-controls="10.1145/3767308.3835243-abstract">
+          Abstract
+        </button>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+        <a href="https://github.com/74587887/HDPS" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a>
+      
+      
+      
+      
+    </div>
+    
+      
+      
+
+      
+      
+
+      
+      
+      
+    
+
+    
+
+    
+      <!-- Hidden abstract block -->
+      <div id="10.1145/3767308.3835243-abstract" class="publication-panel" hidden="">
+        <p>Latent Flow Models have revolutionized compressed-space image synthesis, yet their application to high-fidelity inverse problems remains bottlenecked. In this paper, we trace this dilemma to a fundamental geometric limitation of pre-trained autoencoders, which we term First-Order Manifold Blindness. Severe decoder compression (e.g., retaining only about 2 percent of the original degrees of freedom) produces a rank-deficient Jacobian, rendering high-frequency measurement residuals in its orthogonal complement invisible to latent gradients even when the decoder can represent the target image. To overcome this bottleneck, we propose Hybrid-Domain Posterior Sampling (HDPS), a decoupled inference framework that disentangles physical measurement consistency from semantic prior modeling. HDPS diverges into the pixel space, leveraging Langevin dynamics to absorb precise orthogonal measurement gradients, and subsequently projects these structural corrections back onto the generative manifold. An optimization-based latent alignment is introduced to filter pixel-space artifacts while avoiding the semantic drift of direct encoding. Extensive experiments on diverse inverse problems demonstrate that HDPS establishes a new state-of-the-art, successfully recovering the high-frequency structural precision that latent-only solvers inherently discard. The code is available at https://github.com/74587887/HDPS.</p>
+      </div>
+    
+
+    
+
+    
+  </div>
+</div>
+</li></ol>
+<h2 class="bibliography">2025</h2>
+<ol class="bibliography">
+<li>
+
+<div class="row">
+  
+    <div class="col-12 col-sm-2 publication-meta">
+      
+        <div class="publication-labels">
+          
+            
+            <span class="publication-label publication-venue">KBS</span>
+          
+          
+        </div>
+      
+
+      
+    </div>
+  
+
+  <!-- Entry bib key -->
+  <div id="ZHANG2025114554" class="col publication-entry">
     <!-- Title -->
     <div class="title">ICCR-Diff: Identity-Preserving and Controllable Craniofacial Reconstruction with Diffusion Models</div>
     <!-- Author -->
@@ -284,7 +403,9 @@
       
 
       
-        <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+        <button type="button" class="btn btn-sm z-depth-0" data-publication-toggle="" aria-expanded="false" aria-controls="ZHANG2025114554-abstract">
+          Abstract
+        </button>
       
       
       
@@ -317,7 +438,7 @@
 
     
       <!-- Hidden abstract block -->
-      <div class="abstract hidden">
+      <div id="ZHANG2025114554-abstract" class="publication-panel" hidden="">
         <p>Craniofacial reconstruction predicts craniofacial features from skull morphology to reconstruct the craniofacial surface. Although previous methods have achieved promising performance, they face three critical limitations: insufficient image quality, poor identity preservation, and difficulties with conditional control. To overcome these challenges, we propose a novel diffusion-based craniofacial reconstruction method that preserves identity across domain transfer. Our approach incorporates multiple modules to separately manage multimodal information including skull data, landmarks, texture features, and biometric information, yielding high-fidelity results under various constraints. Furthermore, by enabling flexible modification of biometric information through standardized text prompts, our method achieves fine-grained control while maintaining individual identity characteristics. Extensive experimental results demonstrate that our method outperforms existing approaches in image quality and identity retrieval, showcasing exceptional robustness, strong identity preservation, and enhanced editability. Our code is available at: https://github.com/mqzhang2024/ICCR.</p>
       </div>
     
@@ -329,21 +450,28 @@
 </div>
 </li>
 <li>
+
 <div class="row">
   
-    <div class="col col-sm-2 abbr">
-          <abbr class="badge rounded w-100">ACM MM</abbr>
-        
+    <div class="col-12 col-sm-2 publication-meta">
       
-
-
+        <div class="publication-labels">
+          
+            
+            <span class="publication-label publication-venue">ACM MM</span>
+          
+          
+            <span class="publication-label publication-presentation">Oral</span>
+          
+        </div>
+      
 
       
     </div>
   
 
   <!-- Entry bib key -->
-  <div id="wu2025enhancing" class="col-sm-8">
+  <div id="wu2025enhancing" class="col publication-entry">
     <!-- Title -->
     <div class="title">Enhancing Diffusion Model Stability for Image Restoration via Gradient Management</div>
     <!-- Author -->
@@ -392,7 +520,9 @@
       
 
       
-        <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+        <button type="button" class="btn btn-sm z-depth-0" data-publication-toggle="" aria-expanded="false" aria-controls="wu2025enhancing-abstract">
+          Abstract
+        </button>
       
       
       
@@ -425,8 +555,8 @@
 
     
       <!-- Hidden abstract block -->
-      <div class="abstract hidden">
-        <p>Diffusion models have shown remarkable promise for image restoration by leveraging powerful priors. Prominent methods typically frame the restoration problem within a Bayesian inference framework, which iteratively combines a denoising step with a likelihood guidance step. However, the interactions between these two components in the generation process remain underexplored. In this paper, we analyze the underlying gradient dynamics of these components and identify significant instabilities. Specifically, we demonstrate conflicts between the prior and likelihood gradient directions, alongside temporal fluctuations in the likelihood gradient itself. We show that these instabilities disrupt the generative process and compromise restoration performance. To address these issues, we propose Stabilized Progressive Gradient Diffusion (SPGD), a novel gradient management technique. SPGD integrates two synergistic components: (1) a progressive likelihood warm-up strategy to mitigate gradient conflicts; and (2) adaptive directional momentum (ADM) smoothing to reduce fluctuations in the likelihood gradient. Extensive experiments across diverse restoration tasks demonstrate that SPGD significantly enhances generation stability, leading to state-of-the-art performance in quantitative metrics and visually superior results. Code is available at \hrefhttps://github.com/74587887/SPGDhere.</p>
+      <div id="wu2025enhancing-abstract" class="publication-panel" hidden="">
+        <p>Diffusion models have shown remarkable promise for image restoration by leveraging powerful priors. Prominent methods typically frame the restoration problem within a Bayesian inference framework, which iteratively combines a denoising step with a likelihood guidance step. However, the interactions between these two components in the generation process remain underexplored. In this paper, we analyze the underlying gradient dynamics of these components and identify significant instabilities. Specifically, we demonstrate conflicts between the prior and likelihood gradient directions, alongside temporal fluctuations in the likelihood gradient itself. We show that these instabilities disrupt the generative process and compromise restoration performance. To address these issues, we propose Stabilized Progressive Gradient Diffusion (SPGD), a novel gradient management technique. SPGD integrates two synergistic components: (1) a progressive likelihood warm-up strategy to mitigate gradient conflicts; and (2) adaptive directional momentum (ADM) smoothing to reduce fluctuations in the likelihood gradient. Extensive experiments across diverse restoration tasks demonstrate that SPGD significantly enhances generation stability, leading to state-of-the-art performance in quantitative metrics and visually superior results.</p>
       </div>
     
 
@@ -437,21 +567,26 @@
 </div>
 </li>
 <li>
+
 <div class="row">
   
-    <div class="col col-sm-2 abbr">
-          <abbr class="badge rounded w-100">QIMS</abbr>
-        
+    <div class="col-12 col-sm-2 publication-meta">
       
-
-
+        <div class="publication-labels">
+          
+            
+            <span class="publication-label publication-venue">QIMS</span>
+          
+          
+        </div>
+      
 
       
     </div>
   
 
   <!-- Entry bib key -->
-  <div id="yangfan2025pelvicfloor" class="col-sm-8">
+  <div id="yangfan2025pelvicfloor" class="col publication-entry">
     <!-- Title -->
     <div class="title">Combining pelvic floor ultrasonography with deep learning to diagnose anterior compartment organ prolapse</div>
     <!-- Author -->
@@ -505,7 +640,9 @@
       
 
       
-        <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+        <button type="button" class="btn btn-sm z-depth-0" data-publication-toggle="" aria-expanded="false" aria-controls="yangfan2025pelvicfloor-abstract">
+          Abstract
+        </button>
       
       
       
@@ -536,7 +673,7 @@
 
     
       <!-- Hidden abstract block -->
-      <div class="abstract hidden">
+      <div id="yangfan2025pelvicfloor-abstract" class="publication-panel" hidden="">
         <p>Anterior compartment prolapse is a common pelvic organ prolapse (POP), which occurs frequently among middle-aged and elderly women and can cause urinary incontinence, perineal pain and swelling, and seriously affect their physical and mental health. At present, pelvic floor ultrasound is the primary examination method, but it is not carried out by many primary medical institutions due to the significant shortcomings of training in the early stage and the variable image quality. There has been great progress in the application of deep learning (DL) in image-based diagnosis in various clinical contexts. The main purpose of this study was to improve the speed and reliability of pelvic floor ultrasound diagnosis of POP by training neural networks to interpret ultrasound images, thereby facilitating the diagnosis and treatment of POP in primary care.</p>
       </div>
     
@@ -551,22 +688,28 @@
 <h2 class="bibliography">2024</h2>
 <ol class="bibliography">
 <li>
+
 <div class="row">
   
-    <div class="col col-sm-2 abbr">
-          <abbr class="badge rounded w-100">ACM MM</abbr>
-        
-      <abbr class="award badge rounded w-100">Oral</abbr>
+    <div class="col-12 col-sm-2 publication-meta">
       
-
-
+        <div class="publication-labels">
+          
+            
+            <span class="publication-label publication-venue">ACM MM</span>
+          
+          
+            <span class="publication-label publication-presentation">Oral</span>
+          
+        </div>
+      
 
       
     </div>
   
 
   <!-- Entry bib key -->
-  <div id="wu2024diffusionposteriorproximalsampling" class="col-sm-8">
+  <div id="wu2024diffusionposteriorproximalsampling" class="col publication-entry">
     <!-- Title -->
     <div class="title">Diffusion Posterior Proximal Sampling for Image Restoration</div>
     <!-- Author -->
@@ -602,7 +745,7 @@
     
 
     <div class="periodical">
-      <em>Proceedings of the 32st ACM International Conference on Multimedia</em>,  2024
+      <em>Proceedings of the 32nd ACM International Conference on Multimedia</em>,  2024
     </div>
     <div class="periodical">
       
@@ -622,7 +765,9 @@
       
 
       
-        <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+        <button type="button" class="btn btn-sm z-depth-0" data-publication-toggle="" aria-expanded="false" aria-controls="wu2024diffusionposteriorproximalsampling-abstract">
+          Abstract
+        </button>
       
       
       
@@ -657,7 +802,7 @@
 
     
       <!-- Hidden abstract block -->
-      <div class="abstract hidden">
+      <div id="wu2024diffusionposteriorproximalsampling-abstract" class="publication-panel" hidden="">
         <p>Diffusion models have demonstrated remarkable efficacy in generating high-quality samples. Existing diffusion-based image restoration algorithms exploit pre-trained diffusion models to leverage data priors, yet they still preserve elements inherited from the unconditional generation paradigm. These strategies initiate the denoising process with pure white noise and incorporate random noise at each generative step, leading to over-smoothed results. In this paper, we introduce a refined paradigm for diffusion-based image restoration. Specifically, we opt for a sample consistent with the measurement identity at each generative step, exploiting the sampling selection as an avenue for output stability and enhancement. Besides, we start the restoration process with an initialization combined with the measurement signal, providing supplementary information to better align the generative process. Extensive experimental results and analyses validate the effectiveness of our proposed approach across diverse image restoration tasks.</p>
       </div>
     
@@ -669,21 +814,26 @@
 </div>
 </li>
 <li>
+
 <div class="row">
   
-    <div class="col col-sm-2 abbr">
-          <abbr class="badge rounded w-100">PRL</abbr>
-        
+    <div class="col-12 col-sm-2 publication-meta">
       
-
-
+        <div class="publication-labels">
+          
+            
+            <span class="publication-label publication-venue">PRL</span>
+          
+          
+        </div>
+      
 
       
     </div>
   
 
   <!-- Entry bib key -->
-  <div id="lsc2024prl" class="col-sm-8">
+  <div id="lsc2024prl" class="col publication-entry">
     <!-- Title -->
     <div class="title">Self-Supervised Domain Adaptation with Significance-Oriented Masking for Pelvic Organ Prolapse Detection</div>
     <!-- Author -->
@@ -772,21 +922,26 @@
 </div>
 </li>
 <li>
+
 <div class="row">
   
-    <div class="col col-sm-2 abbr">
-          <abbr class="badge rounded w-100">IEEE TKDE</abbr>
-        
+    <div class="col-12 col-sm-2 publication-meta">
       
-
-
+        <div class="publication-labels">
+          
+            
+            <span class="publication-label publication-venue">IEEE TKDE</span>
+          
+          
+        </div>
+      
 
       
     </div>
   
 
   <!-- Entry bib key -->
-  <div id="tan2024tkde" class="col-sm-8">
+  <div id="tan2024tkde" class="col publication-entry">
     <!-- Title -->
     <div class="title">Euclidean Distance Is Not Your Swiss Army Knife</div>
     <!-- Author -->
@@ -873,21 +1028,26 @@
 </div>
 </li>
 <li>
+
 <div class="row">
   
-    <div class="col col-sm-2 abbr">
-          <abbr class="badge rounded w-100">arXiv</abbr>
-        
+    <div class="col-12 col-sm-2 publication-meta">
       
-
-
+        <div class="publication-labels">
+          
+            
+            <span class="publication-label publication-venue">arXiv</span>
+          
+          
+        </div>
+      
 
       
     </div>
   
 
   <!-- Entry bib key -->
-  <div id="he2024fast" class="col-sm-8">
+  <div id="he2024fast" class="col publication-entry">
     <!-- Title -->
     <div class="title">Fast and Stable Diffusion Inverse Solver with History Gradient Update</div>
     <!-- Author -->
@@ -943,7 +1103,9 @@
       
 
       
-        <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+        <button type="button" class="btn btn-sm z-depth-0" data-publication-toggle="" aria-expanded="false" aria-controls="he2024fast-abstract">
+          Abstract
+        </button>
       
       
       
@@ -974,7 +1136,7 @@
 
     
       <!-- Hidden abstract block -->
-      <div class="abstract hidden">
+      <div id="he2024fast-abstract" class="publication-panel" hidden="">
         <p>Diffusion models have recently been recognised as efficient inverse problem solvers due to their ability to produce high-quality reconstruction results without relying on pairwise data training. Existing diffusion-based solvers utilize Gradient Descent strategy to get a optimal sample solution. However, these solvers only calculate the current gradient and have not utilized any history information of sampling process, thus resulting in unstable optimization progresses and suboptimal solutions. To address this issue, we propose to utilize the history information of the diffusion-based inverse solvers. In this paper, we first prove that, in previous work, using the gradient descent method to optimize the data fidelity term is convergent. Building on this, we introduce the incorporation of historical gradients into this optimization process, termed History Gradient Update (HGU). We also provide theoretical evidence that HGU ensures the convergence of the entire algorithm. It’s worth noting that HGU is applicable to both pixel-based and latent-based diffusion model solvers. Experimental results demonstrate that, compared to previous sampling algorithms, sampling algorithms with HGU achieves state-of-the-art results in medical image reconstruction, surpassing even supervised learning methods. Additionally, it achieves competitive results on natural images.</p>
       </div>
     
@@ -989,21 +1151,26 @@
 <h2 class="bibliography">2023</h2>
 <ol class="bibliography">
 <li>
+
 <div class="row">
   
-    <div class="col col-sm-2 abbr">
-          <abbr class="badge rounded w-100">ACM MM</abbr>
-        
+    <div class="col-12 col-sm-2 publication-meta">
       
-
-
+        <div class="publication-labels">
+          
+            
+            <span class="publication-label publication-venue">ACM MM</span>
+          
+          
+        </div>
+      
 
       
     </div>
   
 
   <!-- Entry bib key -->
-  <div id="liu2023preserving" class="col-sm-8">
+  <div id="liu2023preserving" class="col publication-entry">
     <!-- Title -->
     <div class="title">Preserving Local and Global Information: An Effective Metric-based Subspace Clustering</div>
     <!-- Author -->
@@ -1089,21 +1256,26 @@
 </div>
 </li>
 <li>
+
 <div class="row">
   
-    <div class="col col-sm-2 abbr">
-          <abbr class="badge rounded w-100">AAAI</abbr>
-        
+    <div class="col-12 col-sm-2 publication-meta">
       
-
-
+        <div class="publication-labels">
+          
+            
+            <span class="publication-label publication-venue">AAAI</span>
+          
+          
+        </div>
+      
 
       
     </div>
   
 
   <!-- Entry bib key -->
-  <div id="tan2023metric" class="col-sm-8">
+  <div id="tan2023metric" class="col publication-entry">
     <!-- Title -->
     <div class="title">Metric multi-view graph clustering</div>
     <!-- Author -->
@@ -1190,21 +1362,26 @@
 </div>
 </li>
 <li>
+
 <div class="row">
   
-    <div class="col col-sm-2 abbr">
-          <abbr class="badge rounded w-100">PR</abbr>
-        
+    <div class="col-12 col-sm-2 publication-meta">
       
-
-
+        <div class="publication-labels">
+          
+            
+            <span class="publication-label publication-venue">PR</span>
+          
+          
+        </div>
+      
 
       
     </div>
   
 
   <!-- Entry bib key -->
-  <div id="wu2023pure" class="col-sm-8">
+  <div id="wu2023pure" class="col publication-entry">
     <!-- Title -->
     <div class="title">Pure graph-guided multi-view subspace clustering</div>
     <!-- Author -->
@@ -1291,21 +1468,26 @@
 </div>
 </li>
 <li>
+
 <div class="row">
   
-    <div class="col col-sm-2 abbr">
-          <abbr class="badge rounded w-100">IJCNN</abbr>
-        
+    <div class="col-12 col-sm-2 publication-meta">
       
-
-
+        <div class="publication-labels">
+          
+            
+            <span class="publication-label publication-venue">IJCNN</span>
+          
+          
+        </div>
+      
 
       
     </div>
   
 
   <!-- Entry bib key -->
-  <div id="yang2023st" class="col-sm-8">
+  <div id="yang2023st" class="col publication-entry">
     <!-- Title -->
     <div class="title">ST-CA YOLOv5: Improved YOLOv5 based on Swin Transformer and Coordinate Attention for Surface Defect Detection</div>
     <!-- Author -->
@@ -1392,22 +1574,28 @@
 <h2 class="bibliography">2022</h2>
 <ol class="bibliography">
 <li>
+
 <div class="row">
   
-    <div class="col col-sm-2 abbr">
-          <abbr class="badge rounded w-100">NeurIPS</abbr>
-        
-      <abbr class="award badge rounded w-100">Spotlight</abbr>
+    <div class="col-12 col-sm-2 publication-meta">
       
-
-
+        <div class="publication-labels">
+          
+            
+            <span class="publication-label publication-venue">NeurIPS</span>
+          
+          
+            <span class="publication-label publication-presentation">Spotlight</span>
+          
+        </div>
+      
 
       
     </div>
   
 
   <!-- Entry bib key -->
-  <div id="huang2022multi" class="col-sm-8">
+  <div id="huang2022multi" class="col publication-entry">
     <!-- Title -->
     <div class="title">Multi-view subspace clustering on topological manifold</div>
     <!-- Author -->
@@ -1498,21 +1686,26 @@
 </div>
 </li>
 <li>
+
 <div class="row">
   
-    <div class="col col-sm-2 abbr">
-          <abbr class="badge rounded w-100">Mathematics</abbr>
-        
+    <div class="col-12 col-sm-2 publication-meta">
       
-
-
+        <div class="publication-labels">
+          
+            
+            <span class="publication-label publication-venue">Mathematics</span>
+          
+          
+        </div>
+      
 
       
     </div>
   
 
   <!-- Entry bib key -->
-  <div id="zhao2022multi" class="col-sm-8">
+  <div id="zhao2022multi" class="col publication-entry">
     <!-- Title -->
     <div class="title">Multi-view graph clustering by adaptive manifold learning</div>
     <!-- Author -->
@@ -1597,21 +1790,26 @@
 </ol>
 <h2 class="bibliography">2021</h2>
 <ol class="bibliography"><li>
+
 <div class="row">
   
-    <div class="col col-sm-2 abbr">
-          <abbr class="badge rounded w-100">IJCNN</abbr>
-        
+    <div class="col-12 col-sm-2 publication-meta">
       
-
-
+        <div class="publication-labels">
+          
+            
+            <span class="publication-label publication-venue">IJCNN</span>
+          
+          
+        </div>
+      
 
       
     </div>
   
 
   <!-- Entry bib key -->
-  <div id="wu2021automatic" class="col-sm-8">
+  <div id="wu2021automatic" class="col publication-entry">
     <!-- Title -->
     <div class="title">Automatic Cataract Detection with Multi-task Learning</div>
     <!-- Author -->
@@ -1767,7 +1965,7 @@
 
 <!-- Load Common JS -->
 <script src="/assets/js/no_defer.js?2781658a0a2b13ed609542042a859126"></script>
-<script defer src="/assets/js/common.js?e0514a05c5c95ac1a93a8dfd5249b92e"></script>
+<script defer src="/assets/js/common.js?63f4c02fa41f2ebaec5a2f99cef0bc2f"></script>
 <script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script>
 
 <!-- Jupyter Open External Links New Tab -->
